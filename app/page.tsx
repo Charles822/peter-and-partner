@@ -128,7 +128,7 @@ export default function LandingPage() {
           <BusinessIllustration />
         </div>
 
-        <div id="facts" className="py-8 scroll-mt-28">
+        <div id="facts" className="py-8">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="rounded-3xl bg-white border border-gray-100 p-6 text-left">
               <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Who runs it</p>
@@ -153,8 +153,8 @@ export default function LandingPage() {
           </div>
         </div>
 
-        <div id="situation" className="py-16 md:py-20 scroll-mt-28">
-          <p className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4 text-center">How it actually looks</p>
+        <div className="py-16 md:py-20">
+          <p id="situation" className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4 text-center">How it actually looks</p>
           <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-6 font-serif text-center max-w-3xl mx-auto">
             Gemini came with Workspace. Copilot came with Microsoft 365.
           </h2>
@@ -199,8 +199,8 @@ export default function LandingPage() {
           </div>
         </div>
 
-        <div id="audience" className="py-16 md:py-24 scroll-mt-28">
-          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
+        <div className="py-16 md:py-24">
+          <h2 id="audience" className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
             Two kinds of business. Same weekly day.
           </h2>
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
@@ -229,8 +229,8 @@ export default function LandingPage() {
         </div>
 
         {/* The Digital Growth Ladder Section */}
-        <div id="ladder" className="py-24 scroll-mt-28">
-          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">The AI-building ladder</h2>
+        <div className="py-24">
+          <h2 id="ladder" className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">The AI-building ladder</h2>
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-16 leading-relaxed">
             For professional-services firms and brick-and-mortar businesses that want AI in how they operate. One engineer in the office, at least weekly — not a slide deck.
           </p>
@@ -273,13 +273,13 @@ export default function LandingPage() {
           </div>
         </div>
 
-        <div id="first-month" className="py-16 md:py-20 scroll-mt-28">
-          <p className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4 text-center">The first month</p>
+        <div className="py-16 md:py-20">
+          <p id="first-month" className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4 text-center">The first month</p>
           <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
             What the first weeks are for
           </h2>
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
-            Same three steps as the rest of this page. No promised dates, hours saved, or results we cannot show yet. The Macao AI Readiness Check comes first, then the free 20-minute health check, then the weekly day.
+            The Macao AI Readiness Check comes first, then the free 20-minute health check, then the weekly day.
           </p>
           <ol className="grid md:grid-cols-3 gap-6">
             <li className="rounded-3xl bg-white border border-gray-100 p-8 text-left">
@@ -307,10 +307,10 @@ export default function LandingPage() {
         </div>
 
         {/* Weekly mechanic + published price */}
-        <div id="weekly" className="py-16 bg-white rounded-[2.5rem] border border-gray-100 p-8 md:p-12 scroll-mt-28">
+        <div className="py-16 bg-white rounded-[2.5rem] border border-gray-100 p-8 md:p-12">
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
             <div className="lg:w-2/5">
-              <p className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4">The weekly mechanic</p>
+              <p id="weekly" className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4">The weekly mechanic</p>
               <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif">One agreed day a week, in the office.</h2>
               <p className="text-gray-500 font-montserrat leading-relaxed mb-8">
                 Not a consultancy retainer for advice. One engineer, one day, spent building in your tools.
@@ -354,8 +354,8 @@ export default function LandingPage() {
         </div>
 
         {/* Comparison — claims match the offer already on the page */}
-        <div id="compare" className="py-24 scroll-mt-28">
-          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
+        <div className="py-24">
+          <h2 id="compare" className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
             {ROLE_LABEL}, compared
           </h2>
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
@@ -378,7 +378,7 @@ export default function LandingPage() {
                 </tr>
                 <tr className="border-b border-gray-100">
                   <td className="p-5 font-medium text-gray-900">Cost</td>
-                  <td className="p-5">{MONTHLY_PRICE} a month for one day a week. No recruiting cost on this page.</td>
+                  <td className="p-5">{MONTHLY_PRICE} a month for one day a week. There is no recruiting fee.</td>
                   <td className="p-5">A full-time salary and the cost of the search, committed before the first day in the stack.</td>
                 </tr>
                 <tr>
@@ -408,15 +408,15 @@ export default function LandingPage() {
               <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Versus a tool subscription</p>
               <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">Built into tools you already use</h3>
               <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
-                A subscription is another product to log into. The engineer connects Grok, Gemini, or whatever you already have into quotes, follow-ups, bookings, and records — and a person checks what goes out.
+                A subscription is another product to log into. The engineer connects Grok, Gemini, DeepSeek, or whatever you already have into quotes, follow-ups, bookings, and records — and a person checks what goes out.
               </p>
             </div>
           </div>
         </div>
 
         {/* Team Section */}
-        <div id="team" className="py-24 border-t border-gray-100 scroll-mt-28">
-          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">The Team</h2>
+        <div className="py-24 border-t border-gray-100">
+          <h2 id="team" className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">The Team</h2>
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-16">
             One engineer in the office, plus an AI agent that keeps strategy and follow-through tight between visits.
           </p>
@@ -458,8 +458,8 @@ export default function LandingPage() {
         </div>
 
         {/* Clients / Use Cases */}
-        <div id="clients" className="py-24 scroll-mt-28">
-          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-16 font-serif text-center">What We&apos;ve Built</h2>
+        <div className="py-24">
+          <h2 id="clients" className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-16 font-serif text-center">What We&apos;ve Built</h2>
           <div className="grid sm:grid-cols-2 gap-6">
             <div className="p-8 rounded-3xl bg-white border border-gray-100 hover:border-gray-200 hover:shadow-lg transition-all duration-300 text-left">
               <ClientLogo src="/projects/rare.svg" alt="Rare Champagne logo" />
@@ -489,14 +489,14 @@ export default function LandingPage() {
         </div>
 
         {/* Lead Magnet Section */}
-        <div id="health-check" className="py-16 bg-white rounded-[2.5rem] border border-gray-100 p-8 md:p-12 relative overflow-hidden scroll-mt-28">
+        <div className="py-16 bg-white rounded-[2.5rem] border border-gray-100 p-8 md:p-12 relative overflow-hidden">
           <div className="absolute top-0 right-0 p-12 opacity-5 pointer-events-none">
               <Activity className="w-64 h-64 text-gray-900" />
           </div>
 
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12 relative z-10 text-left">
                <div className="max-w-3xl">
-                  <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif">Where would AI actually help?</h2>
+                  <h2 id="health-check" className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif">Where would AI actually help?</h2>
                   <p className="text-gray-500 font-montserrat leading-relaxed">
                     Start with the Macao AI Readiness Check, then book a free 20-minute health check if a meeting can add value. For professional-services firms and brick-and-mortar operators. We map where AI would actually help in how you work — and what has to be fixed first. Not a sales deck. Zero cost. Zero obligation.
                   </p>
@@ -574,8 +574,8 @@ export default function LandingPage() {
         <FaqSection />
 
         {/* Footer */}
-        <div id="book" className="py-20 border-t border-gray-200 mt-12 text-center scroll-mt-28">
-          <h2 className="text-3xl font-medium mb-6 font-serif text-gray-900">Ready to put an engineer in the office?</h2>
+        <div className="py-20 border-t border-gray-200 mt-12 text-center">
+          <h2 id="book" className="text-3xl font-medium mb-6 font-serif text-gray-900">Ready to put an engineer in the office?</h2>
           <p className="text-gray-500 mb-8 max-w-lg mx-auto font-montserrat font-medium leading-relaxed">
             Start with the Macao AI Readiness Check. If a meeting can add value, book the free 20-minute health check after.
           </p>

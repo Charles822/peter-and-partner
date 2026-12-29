@@ -40,6 +40,9 @@
 }
 
 @layer base {
+  [id] {
+    scroll-margin-top: 6.5rem;
+  }
   body {
     @apply bg-[#FAFAFA] text-gray-900 antialiased overflow-x-hidden selection:bg-black selection:text-white font-sans;
   }
