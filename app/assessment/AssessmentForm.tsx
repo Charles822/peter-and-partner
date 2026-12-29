@@ -103,7 +103,6 @@ export function AssessmentForm() {
             </ul>
           </div>
         </div>
-        <p className="text-xs text-gray-400 font-montserrat mb-8">{result.q1Scoring}</p>
         <p className="text-sm text-gray-500 font-montserrat mb-4">
           The 20-minute call is available now.
         </p>

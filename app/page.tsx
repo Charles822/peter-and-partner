@@ -351,8 +351,8 @@ export default function LandingPage() {
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
             Time to start, cost, and what stays with you. One engineer in the office — not a talent pool.
           </p>
-          <div className="overflow-x-auto rounded-3xl border border-gray-100 bg-white mb-8">
-            <table className="w-full min-w-[640px] text-left text-sm font-montserrat">
+          <div className="hidden md:block overflow-x-auto rounded-3xl border border-gray-100 bg-white mb-8">
+            <table className="w-full text-left text-sm font-montserrat">
               <thead>
                 <tr className="border-b border-gray-100 text-xs font-mono uppercase tracking-widest text-gray-400">
                   <th className="p-5 font-medium"> </th>
@@ -378,6 +378,33 @@ export default function LandingPage() {
                 </tr>
               </tbody>
             </table>
+          </div>
+          <div className="md:hidden space-y-4 mb-8">
+            {[
+              {
+                label: "Time to start",
+                offer: "Macao AI Readiness Check, then a free 20-minute health check, then an agreed day in the office.",
+                hire: "A search, interviews, an offer, a notice period, then time to learn how this business actually runs.",
+              },
+              {
+                label: "Cost",
+                offer: `${MONTHLY_PRICE} a month for one day a week. There is no recruiting fee.`,
+                hire: "A full-time salary and the cost of the search, committed before the first day in the stack.",
+              },
+              {
+                label: "What stays with you",
+                offer: "The systems and the work built into the tools you already use. You keep them.",
+                hire: "What they ship while they stay, and what they take with them if they leave.",
+              },
+            ].map((row) => (
+              <div key={row.label} className="rounded-3xl border border-gray-100 bg-white p-5 text-left">
+                <p className="font-montserrat font-semibold text-gray-900 mb-4">{row.label}</p>
+                <p className="text-xs font-mono uppercase tracking-widest text-gray-400 mb-1">This offer</p>
+                <p className="text-sm text-gray-600 font-montserrat leading-relaxed mb-4">{row.offer}</p>
+                <p className="text-xs font-mono uppercase tracking-widest text-gray-400 mb-1">Hiring an AI engineer</p>
+                <p className="text-sm text-gray-600 font-montserrat leading-relaxed">{row.hire}</p>
+              </div>
+            ))}
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="p-8 rounded-3xl bg-white border border-gray-100 text-left">
