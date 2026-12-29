@@ -145,9 +145,12 @@ export default function LandingPage() {
 
         <div className="py-16 md:py-20">
           <p id="situation" className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4 text-center">How it actually looks</p>
-          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-6 font-serif text-center max-w-3xl mx-auto">
-            Gemini came with Workspace. Copilot came with Microsoft 365.
+          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center max-w-3xl mx-auto">
+            You may already have the AI. It is not yet in the work.
           </h2>
+          <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-4 leading-relaxed">
+            Gemini came with Workspace. Copilot came with Microsoft 365.
+          </p>
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
             A few people use it. Most don&apos;t. Someone keeps asking what the plan is. That is a normal starting point for a professional-services firm or a local shop in Macao — not a failure.
           </p>
