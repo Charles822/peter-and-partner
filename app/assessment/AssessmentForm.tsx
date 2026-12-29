@@ -104,6 +104,9 @@ export function AssessmentForm() {
           </div>
         </div>
         <p className="text-xs text-gray-400 font-montserrat mb-8">{result.q1Scoring}</p>
+        <p className="text-sm text-gray-500 font-montserrat mb-4">
+          The 20-minute call is available now.
+        </p>
         <a
           href={result.bookingUrl || CAL_BOOKING_URL}
           target="_blank"

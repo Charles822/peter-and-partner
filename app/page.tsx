@@ -5,7 +5,7 @@ import { HeroTerminal } from './components/HeroTerminal';
 import { BusinessIllustration } from './components/BusinessIllustration';
 import { FaqSection } from './components/FaqSection';
 import { faqJsonLd } from './faq-data';
-import { ASSESSMENT_PATH, BRAND_NAME, CAL_BOOKING_URL, MONTHLY_PRICE, ROLE_LABEL } from '@/lib/brand';
+import { ASSESSMENT_PATH, BRAND_NAME, MONTHLY_PRICE, ROLE_LABEL } from '@/lib/brand';
 import { professionalServiceJsonLd } from '@/lib/seo-jsonld';
 
 function ClientLogo({ src, alt }: { src: string; alt: string }) {
@@ -48,19 +48,9 @@ export default function LandingPage() {
           <div className="h-4 w-px bg-gray-200"></div>
 
           <div className="hidden lg:flex items-center gap-4 text-sm font-medium text-gray-500 font-montserrat">
-            <a href={ASSESSMENT_PATH} className="hover:text-black transition-colors text-nowrap">Readiness check</a>
-            <a href="#health-check" className="hover:text-black transition-colors">Free Health Check</a>
-            <a href="#ladder" className="hover:text-black transition-colors text-nowrap">The Ladder</a>
             <a href="#audience" className="hover:text-black transition-colors">Who it is for</a>
             <a href="#compare" className="hover:text-black transition-colors">Compare</a>
-            <a href="#team" className="hover:text-black transition-colors">Team</a>
-            <a href="#clients" className="hover:text-black transition-colors">Clients</a>
-            <a href="/cess" className="hover:text-black transition-colors text-nowrap">CEF search</a>
             <a href="#faq" className="hover:text-black transition-colors">FAQ</a>
-            <a href="#book" className="hover:text-black transition-colors flex items-center gap-1">
-              Contact
-              <span className="bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded text-[10px] font-bold tracking-tighter">LIVE</span>
-            </a>
           </div>
 
           <div className="h-4 w-px bg-gray-200 hidden lg:block"></div>
@@ -69,7 +59,7 @@ export default function LandingPage() {
             href={ASSESSMENT_PATH}
             className="group bg-black text-white text-xs px-4 py-2.5 rounded-full hover:bg-gray-800 hover:scale-[1.02] transition-all duration-300 flex items-center gap-2 font-montserrat font-medium shadow-lg shadow-black/10 text-nowrap whitespace-nowrap"
           >
-            Start readiness check
+            Book a call
           </a>
         </nav>
       </div>
@@ -559,15 +549,7 @@ export default function LandingPage() {
             >
               Take the readiness check first
             </a>
-            , then{" "}
-            <a
-              href={CAL_BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-900 font-medium underline underline-offset-4 decoration-gray-300 hover:decoration-gray-900 transition-colors"
-            >
-              book the health check
-            </a>.
+            . The 20-minute call is offered after you finish it.
           </p>
         </div>
 
@@ -577,22 +559,14 @@ export default function LandingPage() {
         <div className="py-20 border-t border-gray-200 mt-12 text-center">
           <h2 id="book" className="text-3xl font-medium mb-6 font-serif text-gray-900">Ready to put an engineer in the office?</h2>
           <p className="text-gray-500 mb-8 max-w-lg mx-auto font-montserrat font-medium leading-relaxed">
-            Start with the Macao AI Readiness Check. If a meeting can add value, book the free 20-minute health check after.
+            Start with the Macao AI Readiness Check. The free 20-minute health check is offered after you finish it, if a meeting can add value.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
               <a
                 href={ASSESSMENT_PATH}
                 className="bg-black text-white px-8 py-3 rounded-full font-medium hover:bg-gray-800 transition-colors inline-flex items-center justify-center gap-2 font-montserrat"
               >
-                  Take the readiness check
-              </a>
-              <a
-                href={CAL_BOOKING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-white border border-gray-200 text-gray-900 px-8 py-3 rounded-full font-medium hover:bg-gray-50 transition-colors font-montserrat inline-flex items-center justify-center"
-              >
-                  Book 20 minutes
+                  Book a call
               </a>
               <a
                 href="mailto:peter_mason@agentmail.to"
@@ -600,14 +574,6 @@ export default function LandingPage() {
               >
                   Email Peter
               </a>
-          </div>
-          <div className="mt-10 space-y-2 text-sm text-gray-500 font-montserrat">
-            <p>
-              <a href="/cess" className="text-gray-700 hover:text-black underline underline-offset-4 decoration-gray-300 hover:decoration-gray-900">
-                CEF course search (unofficial)
-              </a>
-              {" "}— keyword search for continuing education courses (English).
-            </p>
           </div>
           <div className="mt-12 space-y-1 text-sm text-gray-500 font-montserrat">
             <p className="font-medium text-gray-700">54 Rua Pedro Coutinho, Edf Hoi Fai, Macao</p>
