@@ -5,13 +5,13 @@
 - **Headline:** An AI engineer in your Macao office, every week.
 - **Model:** Forward / embedded AI engineer — not a consultancy, not a fractional CTO offer.
 - **The Core Offer:** 1 day per week in the client's Macao office for a published retainer of HK$20,000/month.
-- **Positioning:** One engineer who learns how the business works, then connects and builds AI into the tools they already use. Not slide decks.
+- **Positioning:** One engineer who learns how the business works, then connects and builds AI into the tools they already use. Not slide decks. Audience: professional-services firms and brick-and-mortar businesses — not ads, tracking, or campaign measurement.
 
-Do not publish "fractional CTO", "part-time CTO", "On-Call CTO", HK$15,000, or a founding-client discount on public pages.
+Do not publish "fractional CTO", "part-time CTO", "On-Call CTO", HK$15,000, a founding-client discount, or ads/pixel/CAPI/GTM/tracking/campaign-measurement language on public pages.
 
 ## 2. The AI-building ladder
 ### Step 1: Make it work
-Fix the slow site, broken forms, hanging integrations, and blind tracking that would stop AI from being useful.
+Fix the operational basics that block AI: repeated manual work, tools that do not talk to each other, and processes stuck in WhatsApp, email, or spreadsheets.
 
 ### Step 2: Connect the data
 Clean the records, tidy the CRM, and connect the systems so the AI has something reliable to work from.

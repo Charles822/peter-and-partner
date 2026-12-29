@@ -2,17 +2,17 @@ export const faqItems: { question: string; answer: string }[] = [
   {
     question: "What is an on-call AI engineer, and is it right for our company?",
     answer:
-      "It is one AI-savvy engineer embedded in your business—not a consultancy bench and not a slide deck. They learn how you actually operate, then connect and build AI into the tools you already use. It fits when you have a real stack (website, CRM, ads, internal tools) and want someone in the office every week who ships, not a rotating team of advisors.",
+      "It is one AI-savvy engineer embedded in your business—not a consultancy bench and not a slide deck. They learn how you actually operate, then connect and build AI into the tools you already use. It fits professional-services firms and brick-and-mortar businesses that run on WhatsApp, email, spreadsheets, and a CRM—and want someone in the Macao office every week who ships, not a rotating team of advisors.",
   },
   {
-    question: "How is On-Call AI Engineer different from a consultancy or an agency?",
+    question: "How is On-Call AI Engineer different from a consultancy?",
     answer:
       "We are not a consultancy. You get one engineer in your Macao office at least weekly, working in your environment. Priorities are set before the visit, the day is spent building in your tools, and you leave with a short note on what shipped and what comes next—no decks, no junior bench.",
   },
   {
     question: "What does one day a week in our office actually look like?",
     answer:
-      "We agree one day a week on site. Priorities are locked before the visit. That day is spent building in your tools—fixing what blocks AI, connecting data, or putting agents and automations into real work. You get a short written note on what shipped and what is next. Async check-ins happen only when they unblock the following visit.",
+      "We agree one day a week on site. Priorities are locked before the visit. That day is spent building in your tools—unblocking the operational basics, connecting data, or putting agents and automations into real work. You get a short written note on what shipped and what is next. Async check-ins happen only when they unblock the following visit.",
   },
   {
     question: "Do you only work with businesses in Macao?",
@@ -22,7 +22,7 @@ export const faqItems: { question: string; answer: string }[] = [
   {
     question: "What happens in the free 20-minute health check?",
     answer:
-      "It is a structured conversation about where AI would actually help in your business, and what has to be fixed first so that work is not wasted. We look at slow sites, broken forms, hanging integrations, blind tracking, messy records, and CRM gaps—then whether agents or automations belong in leads, support, or internal tasks. You leave with a short prioritized readout. No cost and no obligation.",
+      "It is a structured conversation about where AI would actually help in how you operate, and what has to be fixed first so that work is not wasted. We look at repeated manual work, tools that do not talk to each other, and processes stuck in WhatsApp, email, or spreadsheets—then whether agents or automations belong in leads, support, or internal tasks. You leave with a short prioritized readout. No cost and no obligation.",
   },
   {
     question: "What does ongoing engagement cost?",
@@ -32,7 +32,7 @@ export const faqItems: { question: string; answer: string }[] = [
   {
     question: "What kinds of problems do you take on?",
     answer:
-      "Work follows three steps. Make it work: slow sites, broken forms, hanging integrations, and blind tracking. Connect the data: clean records, tidy the CRM, and join the systems so AI has something reliable to work from. Build the AI in: agents and automations in real work such as leads, support, and internal tasks—and show the team how to run them.",
+      "Work follows three steps. Make it work: repeated manual work, tools that do not talk to each other, and processes stuck in WhatsApp, email, or spreadsheets. Connect the data: clean records, tidy the CRM, and join the systems so AI has something reliable to work from. Build the AI in: agents and automations in real work such as leads, support, and internal tasks—and show the team how to run them.",
   },
   {
     question: "Who is Peter Mason, and what does “AI agent” mean?",

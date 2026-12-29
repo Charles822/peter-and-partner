@@ -125,18 +125,18 @@ export default function LandingPage() {
               <div className="flex items-center justify-around w-1/2 gap-12 px-8">
                   <span className="font-semibold text-lg font-montserrat opacity-50">Next.js</span>
                   <span className="font-semibold text-lg font-montserrat opacity-50">AI Agents</span>
-                  <span className="font-semibold text-lg font-montserrat opacity-50">Meta CAPI</span>
-                  <span className="font-semibold text-lg font-montserrat opacity-50">GTM Server-Side</span>
+                  <span className="font-semibold text-lg font-montserrat opacity-50">CRM</span>
+                  <span className="font-semibold text-lg font-montserrat opacity-50">WhatsApp</span>
                   <span className="font-semibold text-lg font-montserrat opacity-50">SAP Integration</span>
-                  <span className="font-semibold text-lg font-montserrat opacity-50">Shopify/WP</span>
+                  <span className="font-semibold text-lg font-montserrat opacity-50">OpenClaw</span>
               </div>
                <div className="flex items-center justify-around w-1/2 gap-12 px-8">
                   <span className="font-semibold text-lg font-montserrat opacity-50">Next.js</span>
                   <span className="font-semibold text-lg font-montserrat opacity-50">AI Agents</span>
-                  <span className="font-semibold text-lg font-montserrat opacity-50">Meta CAPI</span>
-                  <span className="font-semibold text-lg font-montserrat opacity-50">GTM Server-Side</span>
+                  <span className="font-semibold text-lg font-montserrat opacity-50">CRM</span>
+                  <span className="font-semibold text-lg font-montserrat opacity-50">WhatsApp</span>
                   <span className="font-semibold text-lg font-montserrat opacity-50">SAP Integration</span>
-                  <span className="font-semibold text-lg font-montserrat opacity-50">Shopify/WP</span>
+                  <span className="font-semibold text-lg font-montserrat opacity-50">OpenClaw</span>
               </div>
           </div>
         </div>
@@ -145,7 +145,7 @@ export default function LandingPage() {
         <div id="ladder" className="py-24 scroll-mt-28">
           <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">The AI-building ladder</h2>
           <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-16 leading-relaxed">
-            One engineer in your office, at least weekly. Understand the business first. Then fix, connect, and build AI into the work you already do — not a slide deck.
+            For professional-services firms and brick-and-mortar businesses that want AI in how they operate. One engineer in the office, at least weekly — not a slide deck.
           </p>
           <div className="grid md:grid-cols-3 gap-8">
               <div className="group p-8 rounded-3xl bg-white border border-gray-100 hover:border-gray-200 hover:shadow-xl transition-all duration-300 text-left">
@@ -153,9 +153,9 @@ export default function LandingPage() {
                       <Zap className="w-6 h-6 text-gray-900" />
                   </div>
                   <h3 className="text-xl font-semibold mb-1 font-montserrat">Step 1: Make it work</h3>
-                  <p className="text-sm italic text-gray-600 font-montserrat mb-3">Fix what would stop AI from being useful.</p>
+                  <p className="text-sm italic text-gray-600 font-montserrat mb-3">Fix the operational basics that block AI.</p>
                   <p className="text-sm text-gray-500 leading-relaxed font-montserrat mb-4">
-                      Slow sites, broken forms, hanging integrations, and blind tracking. If the engine is unreliable, AI on top of it will not help. We stabilize what you already have so later work can actually land.
+                      Repeated manual work, tools that do not talk to each other, and processes stuck in WhatsApp, email, or spreadsheets. Until that is sorted, AI on top of it will not help. We stabilize how the business actually runs so later work can land.
                   </p>
                   <span className="text-xs font-bold font-mono text-gray-400 uppercase tracking-widest">Make it work</span>
               </div>
@@ -292,17 +292,9 @@ export default function LandingPage() {
               <ClientLogo src="/projects/agence-symbiose-logo.svg" alt="Agence Symbiose logo" />
               <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-2">Agence Symbiose</h3>
               <p className="text-sm text-gray-500 leading-relaxed font-montserrat mb-4">
-                Meta lead automation — less manual triage, faster handoff from ad click to qualified conversation.
+                Lead automation — less manual triage, faster handoff from an inquiry to a qualified conversation.
               </p>
               <span className="text-xs font-bold font-mono text-gray-400 uppercase tracking-widest">Build the AI in</span>
-            </div>
-            <div className="p-8 rounded-3xl bg-white border border-gray-100 hover:border-gray-200 hover:shadow-lg transition-all duration-300 text-left">
-              <ClientLogo src="/projects/nauticalvibes.png" alt="Nautical Vibes logo" />
-              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-2">Nautical Vibes</h3>
-              <p className="text-sm text-gray-500 leading-relaxed font-montserrat mb-4">
-                Server-side tracking with Google Tag Manager — more reliable measurement and cleaner signal for campaigns.
-              </p>
-              <span className="text-xs font-bold font-mono text-gray-400 uppercase tracking-widest">Make it work</span>
             </div>
             <div className="p-8 rounded-3xl bg-white border border-gray-100 hover:border-gray-200 hover:shadow-lg transition-all duration-300 text-left">
               <ClientLogo src="/projects/voxai.png" alt="VoxAI logo" />
@@ -325,7 +317,7 @@ export default function LandingPage() {
                <div className="max-w-3xl">
                   <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif">Where would AI actually help?</h2>
                   <p className="text-gray-500 font-montserrat leading-relaxed">
-                    A free 20-minute health check. We map where AI would pay off in your business — and what has to be fixed first so it is not wasted on a slow site, broken forms, hanging integrations, or messy records. Not a sales deck. Zero cost. Zero obligation.
+                    A free 20-minute health check for professional-services firms and brick-and-mortar operators. We map where AI would actually help in how you work — and what has to be fixed first so it is not wasted on WhatsApp threads, email piles, or spreadsheet processes. Not a sales deck. Zero cost. Zero obligation.
                   </p>
                </div>
                <div className="flex items-center gap-2 text-xs font-mono text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full shrink-0 border border-emerald-100/80">
@@ -342,7 +334,7 @@ export default function LandingPage() {
                   </div>
                   <h3 className="font-montserrat font-semibold text-gray-900 mb-2">Make it work</h3>
                   <p className="text-sm text-gray-500 font-montserrat leading-relaxed flex-1">
-                    Slow sites, broken forms, hanging integrations, and blind tracking — what would stop AI from being useful.
+                    Repeated manual work, tools that do not talk to each other, and processes stuck in WhatsApp, email, or spreadsheets.
                   </p>
                   <span className="text-xs font-bold font-mono text-gray-400 uppercase tracking-widest mt-4">Fix first</span>
               </div>

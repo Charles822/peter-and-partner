@@ -129,7 +129,7 @@ export default function CessPage() {
 
         <section className="mt-16 pt-12 border-t border-gray-200 text-center">
           <p className="text-gray-600 font-montserrat text-sm mb-4 max-w-xl mx-auto">
-            Need integrations, tracking, or automation for your Macao business?
+            Need AI built into how your Macao business actually operates?
           </p>
           <Link
             href="/#book"

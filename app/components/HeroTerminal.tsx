@@ -7,7 +7,7 @@ const COMMAND = "oncall-ai health-check --macao";
 
 const OUTPUT: { text: string; className: string }[] = [
   {
-    text: "[work] site · forms · integrations · tracking … OK",
+    text: "[work] manual work · WhatsApp · email · spreadsheets … OK",
     className: "text-emerald-400/95",
   },
   {

@@ -49,8 +49,8 @@ export const metadata: Metadata = {
     "on-call AI engineer",
     "AI automation Macao",
     "CRM integration Macao",
-    "server-side tracking",
-    "Meta CAPI",
+    "professional services AI Macao",
+    "brick and mortar AI",
     "Macao SME technology",
   ],
   openGraph: {
