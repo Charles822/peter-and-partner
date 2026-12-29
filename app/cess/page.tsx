@@ -9,8 +9,7 @@ import {
   CESS_METADATA_TITLE,
   CESS_OG_TITLE,
 } from "./cess-jsonld";
-
-const CAL_BOOKING_URL = "https://cal.com/charles-fauchet-58ajxq/30min";
+import { BRAND_NAME, CAL_BOOKING_URL } from "@/lib/brand";
 
 export const metadata: Metadata = {
   title: CESS_METADATA_TITLE,
@@ -31,7 +30,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_MO",
     url: "/cess",
-    siteName: "On-Call CTO",
+    siteName: BRAND_NAME,
     title: CESS_OG_TITLE,
     description: CESS_METADATA_DESCRIPTION,
   },
@@ -62,7 +61,7 @@ export default function CessPage() {
             <span className="bg-black text-white p-1 rounded-md">
               <Code2 className="w-4 h-4" />
             </span>
-            On-Call CTO
+            {BRAND_NAME}
           </Link>
           <div className="flex items-center gap-4 text-sm font-montserrat">
             <Link href="/" className="text-gray-500 hover:text-black">
@@ -130,19 +129,19 @@ export default function CessPage() {
 
         <section className="mt-16 pt-12 border-t border-gray-200 text-center">
           <p className="text-gray-600 font-montserrat text-sm mb-4 max-w-xl mx-auto">
-            Need integrations, tracking, or automation for your Macao business?
+            Need AI built into how your Macao business actually operates?
           </p>
           <Link
             href="/#book"
             className="inline-flex text-sm font-montserrat font-medium text-gray-900 underline underline-offset-4 decoration-gray-300 hover:decoration-gray-900"
           >
-            Talk to On-Call CTO
+            Talk to {BRAND_NAME}
           </Link>
         </section>
       </main>
 
       <footer className="border-t border-gray-100 py-8 text-center text-xs text-gray-400 font-mono uppercase tracking-widest">
-        © {new Date().getFullYear()} On-Call CTO · Metaverse Consulting · Macao
+        © {new Date().getFullYear()} {BRAND_NAME} · Macao
       </footer>
     </div>
   );

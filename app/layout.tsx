@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Instrument_Serif, JetBrains_Mono, Montserrat } from "next/font/google";
+import { BRAND_NAME, MONTHLY_PRICE, ROLE_LABEL } from "@/lib/brand";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
@@ -25,9 +26,8 @@ const montserrat = Montserrat({
   variable: '--font-montserrat',
 });
 
-const title = "On-Call CTO | Macao's Fractional Technical Team";
-const description =
-  "Macao's part-time CTO service. We fix slow websites, broken tracking, and deploy AI automation — one day a week, in your office. Book a free 20-minute technical health check.";
+const title = `${ROLE_LABEL} in Macao | ${BRAND_NAME}`;
+const description = `A ${ROLE_LABEL} in Macao for professional-services firms and brick-and-mortar businesses. One engineer in your office every week — not a consultancy. ${MONTHLY_PRICE} a month. Free 20-minute health check.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -38,25 +38,28 @@ export const metadata: Metadata = {
   },
   title: {
     default: title,
-    template: "%s | On-Call CTO",
+    template: `%s | ${BRAND_NAME}`,
   },
   description,
+  alternates: {
+    canonical: "/",
+  },
   keywords: [
-    "fractional CTO Macao",
-    "part-time CTO Macao",
-    "Macao technical consultant",
-    "technical debt",
+    "AI engineer Macao",
+    "embedded AI engineer",
+    "Forward Deployed Engineer Macao",
+    "on-call AI engineer",
     "AI automation Macao",
-    "server-side tracking",
-    "Meta CAPI",
-    "Google Tag Manager server-side",
+    "CRM integration Macao",
+    "professional services AI Macao",
+    "brick and mortar AI",
     "Macao SME technology",
   ],
   openGraph: {
     type: "website",
     locale: "en_MO",
     url: "/",
-    siteName: "On-Call CTO",
+    siteName: BRAND_NAME,
     title,
     description,
   },

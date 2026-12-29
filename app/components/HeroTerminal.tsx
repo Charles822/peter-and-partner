@@ -2,20 +2,20 @@
 
 import { useEffect, useState } from "react";
 
-const PROMPT = "oncall-cto@macao:~$ ";
-const COMMAND = "oncall-cto health-check --macao";
+const PROMPT = "oncall-ai@macao:~$ ";
+const COMMAND = "oncall-ai health-check --macao";
 
 const OUTPUT: { text: string; className: string }[] = [
   {
-    text: "[relief] stack · forms · Meta/Google/CAPI baseline … OK",
+    text: "[work] manual work · WhatsApp · email · spreadsheets … OK",
     className: "text-emerald-400/95",
   },
   {
-    text: "[data] CRM · pipelines · server-side measurement … OK",
+    text: "[data] records · CRM · connected systems … OK",
     className: "text-sky-400/95",
   },
   {
-    text: "[ai] operational agents (leads + support + ops) … ready",
+    text: "[ai] agents in leads · support · internal tasks … ready",
     className: "text-violet-400/95",
   },
 ];
@@ -109,7 +109,7 @@ export function HeroTerminal() {
 
   return (
     <div
-      className="mt-16 w-full max-w-3xl animate-fade-up delay-500 mx-auto"
+      className="mt-16 w-full max-w-3xl animate-fade-up delay-500 mx-auto relative z-0"
       aria-hidden="true"
     >
       <div className="rounded-xl border border-gray-800 bg-[#0c0c0c] shadow-2xl overflow-hidden ring-1 ring-white/[0.06]">
@@ -120,7 +120,7 @@ export function HeroTerminal() {
             <div className="w-3 h-3 rounded-full bg-green-500/20 border border-green-500/50" />
           </div>
           <div className="mx-auto text-[10px] text-gray-500 font-mono tracking-tight">
-            zsh — oncall-cto@macao
+            zsh — oncall-ai@macao
           </div>
         </div>
 
