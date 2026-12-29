@@ -3,12 +3,12 @@ import { faqItems } from "../faq-data";
 
 export function FaqSection() {
   return (
-    <div id="faq" className="py-24 border-t border-gray-100">
+    <div id="faq" className="py-24 border-t border-gray-100 scroll-mt-28">
       <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
         FAQ
       </h2>
       <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-14 leading-relaxed">
-        Straight answers on how fractional CTO support works in Macao—before you book a health check.
+        Straight answers on how an embedded AI engineer works in Macao—before you book a health check.
       </p>
       <div className="max-w-3xl mx-auto flex flex-col gap-6">
         {faqItems.map((item) => (

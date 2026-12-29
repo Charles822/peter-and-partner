@@ -1,40 +1,37 @@
-# Cursor Project Context: On-Call CTO
+# Cursor Project Context: On-Call AI Engineer
 
 ## 1. Vision & Identity
-- **Brand Name:** On-Call CTO
-- **Tagline:** Macao’s Part-Time CTO & Technical Fixer.
-- **Model:** "Fractional CTO" / CTO-as-a-Service. 
-- **The Core Offer:** 1 Day per Week (In-Office in Macao) for a fixed retainer of 10,000 MOP/month.
-- **Positioning:** We aren't consultants selling slide decks; we are senior engineers who sit in your office and fix your technical debt on the spot.
+- **Brand Name:** On-Call AI Engineer
+- **Headline:** An AI engineer in your Macao office, every week.
+- **Model:** Forward / embedded AI engineer — not a consultancy, not a fractional CTO offer.
+- **The Core Offer:** 1 day per week in the client's Macao office for a published retainer of HK$20,000/month.
+- **Positioning:** One engineer who learns how the business works, then connects and builds AI into the tools they already use. Not slide decks.
 
-## 2. The Refined "Digital Growth Ladder" (The Offer)
-The site must reflect these three distinct steps:
+Do not publish "fractional CTO", "part-time CTO", "On-Call CTO", HK$15,000, or a founding-client discount on public pages.
 
-### Step 1: Technical Relief (The Emergency / "The Doctor")
-- **Hook:** "Stop the bleeding."
-- **Scope:** Fixing slow WordPress sites, SAP/API hanging issues, broken forms, and repairing blind Meta/Google Pixel/CAPI tracking. Making the existing engine work as intended.
+## 2. The AI-building ladder
+### Step 1: Make it work
+Fix the slow site, broken forms, hanging integrations, and blind tracking that would stop AI from being useful.
 
-### Step 2: Data Architecture (The Infrastructure / "The Pipes")
-- **Hook:** "Build the brain."
-- **Scope:** Cleaning historical data, setting up automated pipelines to collect customer data, CRM hygiene, and cross-platform integration. Ensuring data is a reliable asset.
+### Step 2: Connect the data
+Clean the records, tidy the CRM, and connect the systems so the AI has something reliable to work from.
 
-### Step 3: Operational AI (The Leverage / "The Scaling")
-- **Hook:** "Scale the output."
-- **Scope:** Deploying custom AI agents that use the clean data from Step 2 to qualify leads, handle support, or automate internal workflows.
+### Step 3: Build the AI in
+Put agents and automations into real work (leads, support, internal tasks) and show the team how to run them.
 
-## 3. Technical Stack (Next.js 14)
+## 3. Weekly mechanic
+One agreed day a week in the office. Priorities set before the visit; the day is spent building in their tools; a short note on what shipped and what comes next.
+
+## 4. Entry point
+Free 20-minute health check (Cal.com: https://cal.com/charles-fauchet-58ajxq/30min). Reframe as where AI would actually help, and what has to be fixed first.
+
+## 5. Technical Stack
 - **Framework:** Next.js (App Router)
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS v4 (Global styles in `app/globals.css`)
 - **Icons:** Lucide-React
-- **Design Vibe:** Technical, clean, minimalist, high-trust. Use "Glass" navigation, grid backgrounds, and code snippets to project engineering authority.
+- **Design Vibe:** Technical, clean, minimalist, high-trust. Glass navigation, grid backgrounds, code snippets.
 
-## 4. Key Assets to Build
-- **Hero:** Punchy headline about unblocking revenue.
-- **The Ladder:** Visual representation of the 3-step process.
-- **Pricing:** Clear "1-Day-a-Week" retainer block.
-- **Lead Magnet:** "20-Minute Technical Health Check" (Free audit).
-- **The Team:** Peter Mason (CEO/Strategy) & Charles (CTO/Engineering).
-
-## 5. Current Task
-- Finalizing the visual layout of the 3-step ladder and the pricing section to match the "Fixer" branding.
+## 6. Other surfaces
+- `/cess` remains the separate CEF / course search page; keep the link from the landing page.
+- Team: Charles Fauchet (on-site AI engineer) and Peter Mason (AI agent for strategy) — do not describe Peter as CEO of a consultancy.

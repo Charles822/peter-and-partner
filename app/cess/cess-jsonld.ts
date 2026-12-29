@@ -1,3 +1,4 @@
+import { BRAND_NAME } from "@/lib/brand";
 import { getSiteUrl } from "@/lib/site-url";
 
 const OFFICIAL_CEF =
@@ -5,10 +6,10 @@ const OFFICIAL_CEF =
 
 export const CESS_METADATA_TITLE = "CEF course search (unofficial)";
 export const CESS_METADATA_DESCRIPTION =
-  "Keyword search for Macao continuing education (PDAC / CEF) courses — unofficial mirror for English speakers. Built by On-Call CTO; verify all details on the official DSEDJ site.";
+  `Keyword search for Macao continuing education (PDAC / CEF) courses — unofficial mirror for English speakers. Built by ${BRAND_NAME}; verify all details on the official DSEDJ site.`;
 
 /** Matches rendered SERP / Open Graph title (title template from root layout). */
-export const CESS_OG_TITLE = `${CESS_METADATA_TITLE} | On-Call CTO`;
+export const CESS_OG_TITLE = `${CESS_METADATA_TITLE} | ${BRAND_NAME}`;
 
 export function cessFaqItems(): { question: string; answer: string }[] {
   return [
@@ -50,7 +51,7 @@ export function cessJsonLd(): Record<string, unknown> {
         description: CESS_METADATA_DESCRIPTION,
         isPartOf: {
           "@type": "WebSite",
-          name: "On-Call CTO",
+          name: BRAND_NAME,
           url: base,
         },
       },

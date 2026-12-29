@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Instrument_Serif, JetBrains_Mono, Montserrat } from "next/font/google";
+import { BRAND_NAME } from "@/lib/brand";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
@@ -25,9 +26,9 @@ const montserrat = Montserrat({
   variable: '--font-montserrat',
 });
 
-const title = "On-Call CTO | Macao's Fractional Technical Team";
+const title = `${BRAND_NAME} | Embedded in your Macao office`;
 const description =
-  "Macao's part-time CTO service. We fix slow websites, broken tracking, and deploy AI automation — one day a week, in your office. Book a free 20-minute technical health check.";
+  "Not a consultancy. One AI engineer in your Macao office every week who learns how your business works, then connects and builds AI into the tools you already use. HK$20,000 a month. Book a free 20-minute health check.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -38,25 +39,25 @@ export const metadata: Metadata = {
   },
   title: {
     default: title,
-    template: "%s | On-Call CTO",
+    template: `%s | ${BRAND_NAME}`,
   },
   description,
   keywords: [
-    "fractional CTO Macao",
-    "part-time CTO Macao",
-    "Macao technical consultant",
-    "technical debt",
+    "AI engineer Macao",
+    "embedded AI engineer",
+    "forward engineer Macao",
+    "on-call AI engineer",
     "AI automation Macao",
+    "CRM integration Macao",
     "server-side tracking",
     "Meta CAPI",
-    "Google Tag Manager server-side",
     "Macao SME technology",
   ],
   openGraph: {
     type: "website",
     locale: "en_MO",
     url: "/",
-    siteName: "On-Call CTO",
+    siteName: BRAND_NAME,
     title,
     description,
   },
