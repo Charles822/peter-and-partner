@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   keywords: [
     "AI engineer Macao",
     "embedded AI engineer",
-    "forward engineer Macao",
+    "Forward Deployed Engineer Macao",
     "on-call AI engineer",
     "AI automation Macao",
     "CRM integration Macao",

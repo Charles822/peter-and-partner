@@ -3,7 +3,8 @@
 ## 1. Vision & Identity
 - **Brand Name:** On-Call AI Engineer
 - **Headline:** An AI engineer in your Macao office, every week.
-- **Model:** Forward / embedded AI engineer — not a consultancy, not a fractional CTO offer.
+- **Role label:** Forward Deployed Engineer (never “FE” or “forward engineer” on the public site)
+- **Model:** Forward Deployed Engineer embedded weekly — not a consultancy, not a fractional CTO offer.
 - **The Core Offer:** 1 day per week in the client's Macao office for a published retainer of HK$20,000/month.
 - **Positioning:** One engineer who learns how the business works, then connects and builds AI into the tools they already use. Not slide decks. Audience: professional-services firms and brick-and-mortar businesses — not ads, tracking, or campaign measurement.
 
@@ -23,7 +24,8 @@ Put agents and automations into real work (leads, support, internal tasks) and s
 One agreed day a week in the office. Priorities set before the visit; the day is spent building in their tools; a short note on what shipped and what comes next.
 
 ## 4. Entry point
-Free 20-minute health check (Cal.com: https://cal.com/charles-fauchet-58ajxq/30min). Reframe as where AI would actually help, and what has to be fixed first.
+1. `/assessment` — Macao AI Readiness Check (semi-lead magnet). Then Cal.com booking.
+2. Free 20-minute health check (Cal.com: https://cal.com/charles-fauchet-58ajxq/30min). No Calendly URL in this repo.
 
 ## 5. Technical Stack
 - **Framework:** Next.js (App Router)

@@ -4,7 +4,7 @@ import { Code2, Bolt, FileText, Activity, Zap, Monitor, Database, MapPin, Calend
 import { HeroTerminal } from './components/HeroTerminal';
 import { FaqSection } from './components/FaqSection';
 import { faqJsonLd } from './faq-data';
-import { BRAND_NAME, CAL_BOOKING_URL, MONTHLY_PRICE } from '@/lib/brand';
+import { ASSESSMENT_PATH, BRAND_NAME, CAL_BOOKING_URL, MONTHLY_PRICE, ROLE_LABEL } from '@/lib/brand';
 
 function ClientLogo({ src, alt }: { src: string; alt: string }) {
   const isSvg = src.endsWith(".svg");
@@ -42,6 +42,7 @@ export default function LandingPage() {
           <div className="h-4 w-px bg-gray-200"></div>
 
           <div className="hidden lg:flex items-center gap-4 text-sm font-medium text-gray-500 font-montserrat">
+            <a href={ASSESSMENT_PATH} className="hover:text-black transition-colors text-nowrap">Readiness check</a>
             <a href="#health-check" className="hover:text-black transition-colors">Free Health Check</a>
             <a href="#ladder" className="hover:text-black transition-colors text-nowrap">The Ladder</a>
             <a href="#team" className="hover:text-black transition-colors">Team</a>
@@ -57,12 +58,10 @@ export default function LandingPage() {
           <div className="h-4 w-px bg-gray-200 hidden lg:block"></div>
 
           <a
-            href={CAL_BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={ASSESSMENT_PATH}
             className="group bg-black text-white text-xs px-4 py-2.5 rounded-full hover:bg-gray-800 hover:scale-[1.02] transition-all duration-300 flex items-center gap-2 font-montserrat font-medium shadow-lg shadow-black/10 text-nowrap whitespace-nowrap"
           >
-            Book Health Check
+            Start readiness check
           </a>
         </nav>
       </div>
@@ -77,12 +76,12 @@ export default function LandingPage() {
           <div className="flex flex-col items-center text-center relative z-10 max-w-4xl mx-auto">
 
             {/* Badge */}
-            <div className="animate-fade-up delay-100 inline-flex items-center gap-2 bg-gray-50 border border-gray-200 text-gray-600 px-3 py-1 rounded-full text-xs font-mono mb-8 hover:bg-white hover:shadow-sm transition-all cursor-default text-nowrap">
+            <div className="animate-fade-up delay-100 inline-flex items-center gap-2 bg-gray-50 border border-gray-200 text-gray-600 px-3 py-1.5 rounded-full text-[10px] sm:text-xs font-mono mb-8 hover:bg-white hover:shadow-sm transition-all cursor-default text-center max-w-[calc(100vw-2rem)]">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
-              FORWARD ENGINEER • MACAO
+              {ROLE_LABEL.toUpperCase()} · MACAO
             </div>
 
             {/* Headline */}
@@ -98,12 +97,10 @@ export default function LandingPage() {
             {/* Buttons */}
             <div className="animate-fade-up delay-500 flex flex-wrap justify-center gap-4 w-full">
               <a
-                href={CAL_BOOKING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={ASSESSMENT_PATH}
                 className="bg-gray-900 text-white pl-6 pr-5 py-3.5 rounded-xl text-sm hover:bg-black hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2 font-montserrat font-medium shadow-xl shadow-gray-900/20"
               >
-                Book a 20-Min Health Check
+                Macao AI Readiness Check
                 <Bolt className="w-4 h-4" />
               </a>
               <a
@@ -317,7 +314,7 @@ export default function LandingPage() {
                <div className="max-w-3xl">
                   <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif">Where would AI actually help?</h2>
                   <p className="text-gray-500 font-montserrat leading-relaxed">
-                    A free 20-minute health check for professional-services firms and brick-and-mortar operators. We map where AI would actually help in how you work — and what has to be fixed first so it is not wasted on WhatsApp threads, email piles, or spreadsheet processes. Not a sales deck. Zero cost. Zero obligation.
+                    Start with the Macao AI Readiness Check, then book a free 20-minute health check if a meeting can add value. For professional-services firms and brick-and-mortar operators. We map where AI would actually help in how you work — and what has to be fixed first. Not a sales deck. Zero cost. Zero obligation.
                   </p>
                </div>
                <div className="flex items-center gap-2 text-xs font-mono text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full shrink-0 border border-emerald-100/80">
@@ -373,12 +370,19 @@ export default function LandingPage() {
           <p className="mt-10 text-gray-600 font-montserrat text-sm md:text-base leading-relaxed max-w-3xl relative z-10">
             You leave with a short prioritized readout — where AI would actually help, and what has to be fixed first.{" "}
             <a
+              href={ASSESSMENT_PATH}
+              className="text-gray-900 font-medium underline underline-offset-4 decoration-gray-300 hover:decoration-gray-900 transition-colors"
+            >
+              Take the readiness check first
+            </a>
+            , then{" "}
+            <a
               href={CAL_BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-900 font-medium underline underline-offset-4 decoration-gray-300 hover:decoration-gray-900 transition-colors"
             >
-              Book the health check
+              book the health check
             </a>.
           </p>
         </div>
@@ -389,16 +393,22 @@ export default function LandingPage() {
         <div id="book" className="py-20 border-t border-gray-200 mt-12 text-center scroll-mt-28">
           <h2 className="text-3xl font-medium mb-6 font-serif text-gray-900">Ready to put an engineer in the office?</h2>
           <p className="text-gray-500 mb-8 max-w-lg mx-auto font-montserrat font-medium leading-relaxed">
-            Book your 20-minute health check. Zero cost. Zero obligation. We map where AI would help and what has to be fixed first.
+            Start with the Macao AI Readiness Check. If a meeting can add value, book the free 20-minute health check after.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
+              <a
+                href={ASSESSMENT_PATH}
+                className="bg-black text-white px-8 py-3 rounded-full font-medium hover:bg-gray-800 transition-colors inline-flex items-center justify-center gap-2 font-montserrat"
+              >
+                  Take the readiness check
+              </a>
               <a
                 href={CAL_BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-black text-white px-8 py-3 rounded-full font-medium hover:bg-gray-800 transition-colors inline-flex items-center justify-center gap-2 font-montserrat"
+                className="bg-white border border-gray-200 text-gray-900 px-8 py-3 rounded-full font-medium hover:bg-gray-50 transition-colors font-montserrat inline-flex items-center justify-center"
               >
-                  Claim Your Free Health Check
+                  Book 20 minutes
               </a>
               <a
                 href="mailto:peter_mason@agentmail.to"
