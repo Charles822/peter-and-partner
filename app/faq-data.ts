@@ -1,13 +1,27 @@
+import { BRAND_NAME, MONTHLY_PRICE, ROLE_LABEL } from "@/lib/brand";
+
 export const faqItems: { question: string; answer: string }[] = [
   {
-    question: "What is an on-call AI engineer, and is it right for our company?",
-    answer:
-      "It is one AI-savvy engineer embedded in your business—not a consultancy bench and not a slide deck. They learn how you actually operate, then connect and build AI into the tools you already use. It fits professional-services firms and brick-and-mortar businesses that run on WhatsApp, email, spreadsheets, and a CRM—and want someone in the Macao office every week who ships, not a rotating team of advisors.",
+    question: `What is a ${ROLE_LABEL}?`,
+    answer: `A ${ROLE_LABEL} is one AI-savvy engineer who sits in your Macao office at least weekly, learns how the business actually runs, then connects and builds AI into the tools you already use. It is not a consultancy bench and not a slide deck. ${BRAND_NAME} is that offer: one engineer, one agreed day a week.`,
   },
   {
-    question: "How is On-Call AI Engineer different from a consultancy?",
+    question: `How is a ${ROLE_LABEL} different from a consultancy?`,
     answer:
-      "We are not a consultancy. You get one engineer in your Macao office at least weekly, working in your environment. Priorities are set before the visit, the day is spent building in your tools, and you leave with a short note on what shipped and what comes next—no decks, no junior bench.",
+      "We are not a consultancy. You get one engineer in your environment, not a rotating team of advisors. Priorities are set before the visit, the day is spent building in your tools, and you leave with a short note on what shipped and what comes next—no decks, no junior bench.",
+  },
+  {
+    question: `How is that different from hiring a full-time engineer?`,
+    answer: `You do not hire a full-time employee. The engagement is one agreed day a week in your Macao office for a published monthly retainer of ${MONTHLY_PRICE}. You still get someone who knows the business and ships in your stack, without a full-time headcount.`,
+  },
+  {
+    question: `What does ${MONTHLY_PRICE} a month include?`,
+    answer: `${MONTHLY_PRICE} a month is one agreed day a week in your office. Priorities are locked before the visit, that day is spent building in your tools, and you get a short written note on what shipped and what is next. The Macao AI Readiness Check and the 20-minute health check are free; the retainer starts only if the fit is clear.`,
+  },
+  {
+    question: "Who is this for?",
+    answer:
+      "Professional-services firms and brick-and-mortar businesses in Macao that want AI in how they operate—quotes, follow-ups, bookings, invoices, candidate and client updates—not another tool they have to learn. It fits when work still lives in WhatsApp, email, or spreadsheets and you want one engineer in the office every week.",
   },
   {
     question: "What does one day a week in our office actually look like?",
@@ -28,11 +42,6 @@ export const faqItems: { question: string; answer: string }[] = [
     question: "What happens in the free 20-minute health check?",
     answer:
       "It is a structured conversation about where AI would actually help in how you operate, and what has to be fixed first so that work is not wasted. We look at repeated manual work, tools that do not talk to each other, and processes stuck in WhatsApp, email, or spreadsheets—then whether agents or automations belong in leads, support, or internal tasks. You leave with a short prioritized readout. No cost and no obligation.",
-  },
-  {
-    question: "What does ongoing engagement cost?",
-    answer:
-      "HK$20,000 a month for one agreed day a week in your office. The health check is free; the retainer starts only if the fit is clear and you want the weekly day.",
   },
   {
     question: "What kinds of problems do you take on?",

@@ -5,6 +5,7 @@ import { HeroTerminal } from './components/HeroTerminal';
 import { FaqSection } from './components/FaqSection';
 import { faqJsonLd } from './faq-data';
 import { ASSESSMENT_PATH, BRAND_NAME, CAL_BOOKING_URL, MONTHLY_PRICE, ROLE_LABEL } from '@/lib/brand';
+import { professionalServiceJsonLd } from '@/lib/seo-jsonld';
 
 function ClientLogo({ src, alt }: { src: string; alt: string }) {
   const isSvg = src.endsWith(".svg");
@@ -29,6 +30,10 @@ export default function LandingPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd()) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceJsonLd()) }}
+      />
       {/* Navbar */}
       <div className="fixed top-6 left-0 right-0 z-[200] isolate flex justify-center px-4 animate-fade-up">
         <nav className="glass-nav border border-gray-200/60 rounded-full pl-5 pr-2 py-2 flex items-center gap-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300">
@@ -45,6 +50,7 @@ export default function LandingPage() {
             <a href={ASSESSMENT_PATH} className="hover:text-black transition-colors text-nowrap">Readiness check</a>
             <a href="#health-check" className="hover:text-black transition-colors">Free Health Check</a>
             <a href="#ladder" className="hover:text-black transition-colors text-nowrap">The Ladder</a>
+            <a href="#compare" className="hover:text-black transition-colors">Compare</a>
             <a href="#team" className="hover:text-black transition-colors">Team</a>
             <a href="#clients" className="hover:text-black transition-colors">Clients</a>
             <a href="/cess" className="hover:text-black transition-colors text-nowrap">CEF search</a>
@@ -226,6 +232,46 @@ export default function LandingPage() {
                   <p className="text-sm text-gray-500 font-montserrat leading-relaxed">A short note on what shipped and what comes next, so the following week starts from a known list.</p>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Comparison — claims match the offer already on the page */}
+        <div id="compare" className="py-24 scroll-mt-28">
+          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
+            {ROLE_LABEL}, compared
+          </h2>
+          <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-16 leading-relaxed">
+            Same facts as the rest of this page. No extra results, no extra numbers.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="p-8 rounded-3xl bg-white border border-gray-100 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Versus a consultancy</p>
+              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">One engineer, not a bench</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                A consultancy sells advice and slide decks. A {ROLE_LABEL} is in your Macao office one day a week, building in your tools. Priorities before the visit, a short note after. Not a rotating team.
+              </p>
+            </div>
+            <div className="p-8 rounded-3xl bg-white border border-gray-100 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Versus a full-time hire</p>
+              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">One day a week, not a headcount</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                A full-time engineer is an employee in the office every day. This offer is {MONTHLY_PRICE} a month for one agreed day a week — someone who still learns the business and ships in your stack, without hiring full-time.
+              </p>
+            </div>
+            <div className="p-8 rounded-3xl bg-white border border-gray-100 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Versus a tool subscription</p>
+              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">Built into the tools you already use</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                A subscription is another product the team has to log into. The engineer connects and builds AI into the tools you already run — WhatsApp, email, spreadsheets, CRM — and shows the team how to run what shipped.
+              </p>
+            </div>
+            <div className="p-8 rounded-3xl bg-black text-white text-left">
+              <p className="text-xs font-mono text-white/50 uppercase tracking-widest mb-2">This offer</p>
+              <h3 className="text-lg font-semibold font-montserrat mb-3">{ROLE_LABEL} in Macao</h3>
+              <p className="text-sm text-white/80 font-montserrat leading-relaxed">
+                One engineer in the office every week. Not a consultancy. {MONTHLY_PRICE} a month. Free 20-minute health check after the Macao AI Readiness Check. For professional-services firms and brick-and-mortar businesses.
+              </p>
             </div>
           </div>
         </div>

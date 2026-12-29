@@ -8,7 +8,7 @@ export function FaqSection() {
         FAQ
       </h2>
       <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-14 leading-relaxed">
-        Straight answers on how an embedded AI engineer works in Macao—before you book a health check.
+        Straight answers on what a Forward Deployed Engineer is in Macao—before you take the readiness check.
       </p>
       <div className="max-w-3xl mx-auto flex flex-col gap-6">
         {faqItems.map((item) => (

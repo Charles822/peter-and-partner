@@ -35,5 +35,7 @@ One agreed day a week in the office. Priorities set before the visit; the day is
 - **Design Vibe:** Technical, clean, minimalist, high-trust. Glass navigation, grid backgrounds, code snippets.
 
 ## 6. Other surfaces
+- Canonical origin is `https://peter-and-partner.vercel.app` (`getSiteUrl()`). Never use `VERCEL_URL`.
+- `/llms.txt` is the GEO fact sheet.
 - `/cess` remains the separate CEF / course search page; keep the link from the landing page.
 - Team: Charles Fauchet (on-site AI engineer) and Peter Mason (AI agent for strategy) — do not describe Peter as CEO of a consultancy.

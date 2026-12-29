@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Instrument_Serif, JetBrains_Mono, Montserrat } from "next/font/google";
-import { BRAND_NAME } from "@/lib/brand";
+import { BRAND_NAME, MONTHLY_PRICE, ROLE_LABEL } from "@/lib/brand";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
@@ -26,9 +26,8 @@ const montserrat = Montserrat({
   variable: '--font-montserrat',
 });
 
-const title = `${BRAND_NAME} | Embedded in your Macao office`;
-const description =
-  "Not a consultancy. One AI engineer in your Macao office every week who learns how your business works, then connects and builds AI into the tools you already use. HK$20,000 a month. Book a free 20-minute health check.";
+const title = `${ROLE_LABEL} in Macao | ${BRAND_NAME}`;
+const description = `A ${ROLE_LABEL} in Macao for professional-services firms and brick-and-mortar businesses. One engineer in your office every week — not a consultancy. ${MONTHLY_PRICE} a month. Free 20-minute health check.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -42,6 +41,9 @@ export const metadata: Metadata = {
     template: `%s | ${BRAND_NAME}`,
   },
   description,
+  alternates: {
+    canonical: "/",
+  },
   keywords: [
     "AI engineer Macao",
     "embedded AI engineer",
