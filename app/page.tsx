@@ -1,7 +1,8 @@
 import React from 'react';
 import Image from 'next/image';
-import { Code2, Bolt, FileText, Activity, Zap, Monitor, Database, MapPin, CalendarDays, ClipboardList, StickyNote } from 'lucide-react';
+import { Code2, Bolt, FileText, Activity, Zap, Monitor, Database, MapPin, CalendarDays, ClipboardList, StickyNote, Building2, Store } from 'lucide-react';
 import { HeroTerminal } from './components/HeroTerminal';
+import { BusinessIllustration } from './components/BusinessIllustration';
 import { FaqSection } from './components/FaqSection';
 import { faqJsonLd } from './faq-data';
 import { ASSESSMENT_PATH, BRAND_NAME, CAL_BOOKING_URL, MONTHLY_PRICE, ROLE_LABEL } from '@/lib/brand';
@@ -50,6 +51,7 @@ export default function LandingPage() {
             <a href={ASSESSMENT_PATH} className="hover:text-black transition-colors text-nowrap">Readiness check</a>
             <a href="#health-check" className="hover:text-black transition-colors">Free Health Check</a>
             <a href="#ladder" className="hover:text-black transition-colors text-nowrap">The Ladder</a>
+            <a href="#audience" className="hover:text-black transition-colors">Who it is for</a>
             <a href="#compare" className="hover:text-black transition-colors">Compare</a>
             <a href="#team" className="hover:text-black transition-colors">Team</a>
             <a href="#clients" className="hover:text-black transition-colors">Clients</a>
@@ -97,7 +99,7 @@ export default function LandingPage() {
 
             {/* Description */}
             <p className="animate-fade-up delay-300 text-lg md:text-xl text-gray-500 leading-relaxed max-w-2xl mb-10 font-montserrat font-medium text-balance">
-              Not a consultancy. One engineer who learns how your business works, then connects and builds the AI into the tools you already use.
+              Not a consultancy. One engineer who works inside your team, learns how the business runs, and ships on your own systems — the tools you already use.
             </p>
 
             {/* Buttons */}
@@ -122,6 +124,59 @@ export default function LandingPage() {
           </div>
         </div>
 
+        <div className="py-8 md:py-12">
+          <BusinessIllustration />
+        </div>
+
+        <div id="facts" className="py-8 scroll-mt-28">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="rounded-3xl bg-white border border-gray-100 p-6 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Who runs it</p>
+              <p className="font-montserrat font-semibold text-gray-900 mb-1">One {ROLE_LABEL}</p>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">One engineer. Not a bench, not a pool of people you never meet.</p>
+            </div>
+            <div className="rounded-3xl bg-white border border-gray-100 p-6 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Where it runs</p>
+              <p className="font-montserrat font-semibold text-gray-900 mb-1">Your Macao office</p>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">One agreed day a week, on site, in the tools you already use.</p>
+            </div>
+            <div className="rounded-3xl bg-white border border-gray-100 p-6 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">What you keep</p>
+              <p className="font-montserrat font-semibold text-gray-900 mb-1">Your systems</p>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">The work is built into the tools you already run. You keep them.</p>
+            </div>
+            <div className="rounded-3xl bg-white border border-gray-100 p-6 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">What it costs</p>
+              <p className="font-montserrat font-semibold text-gray-900 mb-1">{MONTHLY_PRICE} a month</p>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">One day a week. The readiness check and the 20-minute health check are free.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="situation" className="py-16 md:py-20 scroll-mt-28">
+          <p className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4 text-center">How it actually looks</p>
+          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-6 font-serif text-center max-w-3xl mx-auto">
+            Gemini came with Workspace. Copilot came with Microsoft 365.
+          </h2>
+          <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
+            A few people use it. Most don&apos;t. Someone keeps asking what the plan is. That is a normal starting point for a professional-services firm or a local shop in Macao — not a failure.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            <div className="rounded-3xl bg-white border border-gray-100 p-8 text-left">
+              <h3 className="font-montserrat font-semibold text-gray-900 mb-3">License everyone</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                Seats go out company-wide. A handful of people keep using them. Nobody can say what changed in the week&apos;s real work — quotes, follow-ups, bookings, records.
+              </p>
+            </div>
+            <div className="rounded-3xl bg-white border border-gray-100 p-8 text-left">
+              <h3 className="font-montserrat font-semibold text-gray-900 mb-3">Hand it to the most curious person</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                They are good with the tools. They do not own the process, so it stays on their desk. The rest of the team still works in WhatsApp, email, and spreadsheets.
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Tech Stack Marquee */}
         <div className="w-full py-12 mt-4 border-b border-gray-100 marquee-mask relative overflow-hidden">
           <div className="flex w-[200%] animate-infinite-scroll">
@@ -141,6 +196,35 @@ export default function LandingPage() {
                   <span className="font-semibold text-lg font-montserrat opacity-50">SAP Integration</span>
                   <span className="font-semibold text-lg font-montserrat opacity-50">OpenClaw</span>
               </div>
+          </div>
+        </div>
+
+        <div id="audience" className="py-16 md:py-24 scroll-mt-28">
+          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
+            Two kinds of business. Same weekly day.
+          </h2>
+          <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
+            Each month adds a layer to systems that already work. That is the opposite of an agency that sells a project and leaves.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="rounded-3xl bg-white border border-gray-100 p-8 md:p-10 text-left">
+              <div className="w-12 h-12 bg-gray-50 rounded-xl flex items-center justify-center mb-6">
+                <Building2 className="w-6 h-6 text-gray-900" />
+              </div>
+              <h3 className="text-xl font-semibold font-montserrat text-gray-900 mb-3">Professional services</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                Firms and small studios where the week is quotes, follow-ups, candidate and client updates. The engineer sits with how that work actually moves, then builds into the tools the team already uses — not a new product they have to log into.
+              </p>
+            </div>
+            <div className="rounded-3xl bg-white border border-gray-100 p-8 md:p-10 text-left">
+              <div className="w-12 h-12 bg-gray-50 rounded-xl flex items-center justify-center mb-6">
+                <Store className="w-6 h-6 text-gray-900" />
+              </div>
+              <h3 className="text-xl font-semibold font-montserrat text-gray-900 mb-3">Brick-and-mortar</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                Local businesses where bookings, invoices, and client records still live in WhatsApp, email, or a spreadsheet. Same mechanic: one day a week in the office, work that stays in your systems when the day ends.
+              </p>
+            </div>
           </div>
         </div>
 
@@ -187,6 +271,39 @@ export default function LandingPage() {
                   <span className="text-xs font-bold font-mono text-gray-400 uppercase tracking-widest">Build the AI in</span>
               </div>
           </div>
+        </div>
+
+        <div id="first-month" className="py-16 md:py-20 scroll-mt-28">
+          <p className="text-sm font-mono text-gray-500 uppercase tracking-widest mb-4 text-center">The first month</p>
+          <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
+            What the first weeks are for
+          </h2>
+          <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
+            Same three steps as the rest of this page. No promised dates, hours saved, or results we cannot show yet. The Macao AI Readiness Check comes first, then the free 20-minute health check, then the weekly day.
+          </p>
+          <ol className="grid md:grid-cols-3 gap-6">
+            <li className="rounded-3xl bg-white border border-gray-100 p-8 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">First weeks</p>
+              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">Make it work</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                Sit with how the week actually runs. Name the repeated manual work, the tools that do not talk, and what is still stuck in WhatsApp, email, or spreadsheets.
+              </p>
+            </li>
+            <li className="rounded-3xl bg-white border border-gray-100 p-8 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Then</p>
+              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">Connect the data</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                Clean the records that exist, tidy the CRM if there is one, and join the systems so anything we build later has something reliable to work from.
+              </p>
+            </li>
+            <li className="rounded-3xl bg-white border border-gray-100 p-8 text-left">
+              <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">When the ground holds</p>
+              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">Build the AI in</h3>
+              <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
+                Put a first draft or automation into real work — quotes, follow-ups, bookings, internal tasks — on your systems, with a person checking the output. Then the next month adds another layer.
+              </p>
+            </li>
+          </ol>
         </div>
 
         {/* Weekly mechanic + published price */}
@@ -241,10 +358,38 @@ export default function LandingPage() {
           <h2 className="text-4xl md:text-5xl tracking-tight text-gray-900 font-medium mb-4 font-serif text-center">
             {ROLE_LABEL}, compared
           </h2>
-          <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-16 leading-relaxed">
-            Same facts as the rest of this page. No extra results, no extra numbers.
+          <p className="text-center text-gray-500 font-montserrat max-w-2xl mx-auto mb-12 leading-relaxed">
+            Time to start, cost, and what stays with you. One engineer in the office — not a talent pool.
           </p>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="overflow-x-auto rounded-3xl border border-gray-100 bg-white mb-8">
+            <table className="w-full min-w-[640px] text-left text-sm font-montserrat">
+              <thead>
+                <tr className="border-b border-gray-100 text-xs font-mono uppercase tracking-widest text-gray-400">
+                  <th className="p-5 font-medium"> </th>
+                  <th className="p-5 font-medium text-gray-900">This offer</th>
+                  <th className="p-5 font-medium">Hiring an AI engineer</th>
+                </tr>
+              </thead>
+              <tbody className="text-gray-600">
+                <tr className="border-b border-gray-100">
+                  <td className="p-5 font-medium text-gray-900">Time to start</td>
+                  <td className="p-5">Macao AI Readiness Check, then a free 20-minute health check, then an agreed day in the office.</td>
+                  <td className="p-5">A search, interviews, an offer, a notice period, then time to learn how this business actually runs.</td>
+                </tr>
+                <tr className="border-b border-gray-100">
+                  <td className="p-5 font-medium text-gray-900">Cost</td>
+                  <td className="p-5">{MONTHLY_PRICE} a month for one day a week. No recruiting cost on this page.</td>
+                  <td className="p-5">A full-time salary and the cost of the search, committed before the first day in the stack.</td>
+                </tr>
+                <tr>
+                  <td className="p-5 font-medium text-gray-900">What stays with you</td>
+                  <td className="p-5">The systems and the work built into the tools you already use. You keep them.</td>
+                  <td className="p-5">What they ship while they stay, and what they take with them if they leave.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
             <div className="p-8 rounded-3xl bg-white border border-gray-100 text-left">
               <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Versus a consultancy</p>
               <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">One engineer, not a bench</h3>
@@ -256,21 +401,14 @@ export default function LandingPage() {
               <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Versus a full-time hire</p>
               <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">One day a week, not a headcount</h3>
               <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
-                A full-time engineer is an employee in the office every day. This offer is {MONTHLY_PRICE} a month for one agreed day a week — someone who still learns the business and ships in your stack, without hiring full-time.
+                A full-time engineer is an employee every day. This offer is {MONTHLY_PRICE} a month for one agreed day a week, without hiring full-time.
               </p>
             </div>
             <div className="p-8 rounded-3xl bg-white border border-gray-100 text-left">
               <p className="text-xs font-mono text-gray-400 uppercase tracking-widest mb-2">Versus a tool subscription</p>
-              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">Built into the tools you already use</h3>
+              <h3 className="text-lg font-semibold font-montserrat text-gray-900 mb-3">Built into tools you already use</h3>
               <p className="text-sm text-gray-500 font-montserrat leading-relaxed">
-                A subscription is another product the team has to log into. The engineer connects and builds AI into the tools you already run — WhatsApp, email, spreadsheets, CRM — and shows the team how to run what shipped.
-              </p>
-            </div>
-            <div className="p-8 rounded-3xl bg-black text-white text-left">
-              <p className="text-xs font-mono text-white/50 uppercase tracking-widest mb-2">This offer</p>
-              <h3 className="text-lg font-semibold font-montserrat mb-3">{ROLE_LABEL} in Macao</h3>
-              <p className="text-sm text-white/80 font-montserrat leading-relaxed">
-                One engineer in the office every week. Not a consultancy. {MONTHLY_PRICE} a month. Free 20-minute health check after the Macao AI Readiness Check. For professional-services firms and brick-and-mortar businesses.
+                A subscription is another product to log into. The engineer connects Grok, Gemini, or whatever you already have into quotes, follow-ups, bookings, and records — and a person checks what goes out.
               </p>
             </div>
           </div>
@@ -407,7 +545,7 @@ export default function LandingPage() {
                   </div>
                   <h3 className="font-montserrat font-semibold text-gray-900 mb-2">How we work</h3>
                   <p className="text-sm text-gray-500 font-montserrat leading-relaxed flex-1">
-                    One engineer, one agreed day a week in your Macao office, building in your tools — if there is a real fit.
+                    One engineer inside the team, one agreed day a week in your Macao office, shipping on your own systems — if there is a real fit.
                   </p>
                   <span className="text-xs font-bold font-mono text-gray-400 uppercase tracking-widest mt-4">On-site · one day / week</span>
               </div>
