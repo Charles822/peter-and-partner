@@ -37,7 +37,7 @@ export function BusinessIllustration() {
     <figure className="w-full max-w-4xl mx-auto" aria-labelledby="biz-illu-caption">
       <div className="rounded-3xl border border-gray-100 bg-white p-5 md:p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
         <p className="text-[10px] font-mono text-gray-400 uppercase tracking-widest mb-5 text-center md:text-left">
-          Tools you may already use · not partners
+          Tools you may already use
         </p>
         <div className="flex flex-col md:flex-row items-center gap-5 md:gap-6">
           <ul className="flex flex-col gap-2 w-full max-w-xs md:max-w-none md:w-auto">
