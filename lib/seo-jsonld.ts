@@ -2,6 +2,7 @@ import {
   ASSESSMENT_PATH,
   BRAND_NAME,
   CAL_BOOKING_URL,
+  CONTACT_PATH,
   MONTHLY_PRICE,
   ROLE_LABEL,
 } from "@/lib/brand";
@@ -69,6 +70,7 @@ export function llmsTxt(): string {
     "",
     `Home: ${base}/`,
     `Macao AI Readiness Check: ${base}${ASSESSMENT_PATH}`,
+    `Email: ${base}${CONTACT_PATH}`,
     `Book: ${CAL_BOOKING_URL}`,
     "",
     "Work follows three steps: Make it work, Connect the data, Build the AI in.",

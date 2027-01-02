@@ -5,7 +5,7 @@ import { HeroTerminal } from './components/HeroTerminal';
 import { BusinessIllustration } from './components/BusinessIllustration';
 import { FaqSection } from './components/FaqSection';
 import { faqJsonLd } from './faq-data';
-import { ASSESSMENT_PATH, BRAND_NAME, MONTHLY_PRICE, ROLE_LABEL } from '@/lib/brand';
+import { ASSESSMENT_PATH, BRAND_NAME, CONTACT_PATH, MONTHLY_PRICE, ROLE_LABEL } from '@/lib/brand';
 import { professionalServiceJsonLd } from '@/lib/seo-jsonld';
 
 function ClientLogo({ src, alt }: { src: string; alt: string }) {
@@ -599,10 +599,10 @@ export default function LandingPage() {
                   Book a call
               </a>
               <a
-                href="mailto:peter_mason@agentmail.to"
+                href={CONTACT_PATH}
                 className="bg-white border border-gray-200 text-gray-900 px-8 py-3 rounded-full font-medium hover:bg-gray-50 transition-colors font-montserrat inline-flex items-center justify-center"
               >
-                  Email Peter
+                  Email us
               </a>
           </div>
           <div className="mt-12 space-y-1 text-sm text-gray-500 font-montserrat">
