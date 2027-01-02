@@ -89,3 +89,52 @@ export async function sendAssessmentLeadEmail(payload: {
   }
   return { sent: true };
 }
+
+export async function sendContactEmail(payload: {
+  name: string;
+  email: string;
+  message: string;
+}): Promise<EmailStatus> {
+  const cfg = assessmentEmailConfig();
+  if (cfg.dryRun) {
+    return { sent: false, reason: "ASSESSMENT_DRY_RUN is set; email not sent." };
+  }
+  if (cfg.missing.length > 0) {
+    return {
+      sent: false,
+      reason: "Email is not configured. Set the listed environment variables on the host.",
+      missing: cfg.missing,
+    };
+  }
+
+  const text = [
+    "Website contact form — new message",
+    "",
+    `Name: ${payload.name}`,
+    `Email: ${payload.email}`,
+    "",
+    "Message:",
+    payload.message,
+  ].join("\n");
+
+  const res = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${cfg.apiKey}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      from: cfg.from,
+      to: [cfg.to],
+      reply_to: payload.email,
+      subject: `Website contact: ${payload.name}`,
+      text,
+    }),
+  });
+
+  if (!res.ok) {
+    const body = await res.text();
+    return { sent: false, reason: `Resend rejected the send (${res.status}): ${body.slice(0, 240)}` };
+  }
+  return { sent: true };
+}
